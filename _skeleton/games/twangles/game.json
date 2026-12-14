@@ -20,11 +20,11 @@
   },
   "policy": {
     "date_label": "Last updated",
-    "date": "9 December 2026",
+    "date": "14 December 2026",
     "note": [
       "Privacy policy for the Twangles app. Its public address goes into Google Play Console, App Store Connect",
       "and AdMob. Keep it in step with the app: it describes the build that has Google ads only, no accounts,",
-      "no analytics of our own and no purchases. If any of that changes, update this page and the date below."
+      "no analytics of my own and no purchases. If any of that changes, update this page and the date below."
     ]
   }
 }
