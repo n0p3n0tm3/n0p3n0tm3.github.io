@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>{{page_title}}</title>
+<meta name="description" content="{{meta_description}}">
+<link rel="stylesheet" href="../assets/site.css">
+{{#if art_style}}
+<style>
+{{{art_style}}}
+</style>
+{{/if}}
+</head>
+<body class="home">
+<div class="bezel">
+<div class="panel">
+  <main class="split">
+    <section class="info">
+      <div class="name">
+        <img src="{{logo}}" width="{{logo_width}}" height="{{logo_height}}" alt="{{logo_alt_beside_name}}">
+        <h1>{{name}}</h1>
+      </div>
+      <div class="hero">
+        <p class="pitch">{{pitch}}</p>
+{{#if stats}}
+        <div class="hair"></div>
+        <ul class="stats">
+{{#each stats}}
+          <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">{{{icon_shapes}}}</svg><span><b>{{big}}</b><small>{{small}}</small></span></li>
+{{/each}}
+        </ul>
+{{/if}}
+      </div>
+      <p class="about">{{description}}</p>
+      <ul class="features{{#if bullets_in_two_columns}} two{{/if}}">
+{{#each bullets}}
+        <li>{{this}}</li>
+{{/each}}
+      </ul>
+{{#if coming_line}}
+      <p class="caption">{{coming_line}}</p>
+{{/if}}
+      <div class="gap"></div>
+      <div class="thin"></div>
+      <nav class="cards" aria-label="More">
+        <a href="privacy/"><span>Privacy policy</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">{{{icons.shield}}}</svg></a>
+        <a href="mailto:{{site.contact_email}}"><span>Contact</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">{{{icons.mail}}}</svg></a>
+        <a href="../"><span>All games</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">{{{icons.home}}}</svg></a>
+      </nav>
+    </section>
+    <div class="rule"></div>
+    <section class="picture">
+{{#if art}}
+{{{art}}}
+{{else}}
+      <img class="mark" src="{{big_picture.image}}" width="{{big_picture_width}}" height="{{big_picture_height}}" alt="{{big_picture.alt}}">
+{{/if}}
+    </section>
+  </main>
+{{> _footer.html}}
+</div>
+</div>
+</body>
+</html>

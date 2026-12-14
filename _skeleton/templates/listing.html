@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>{{site.listing_title}}</title>
+<meta name="description" content="{{site.listing_description}}">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body class="listing">
+<div class="bezel">
+<div class="panel">
+  <main class="column">
+    <h1>{{site.publisher_name}}</h1>
+    <div class="thin"></div>
+    <div class="games">
+{{#each games}}
+      <article class="game">
+        <img{{#if round_logo_corners_on_listing}} class="square"{{/if}} src="{{slug}}/{{logo}}" width="{{logo_width}}" height="{{logo_height}}" alt="{{logo_alt}}">
+        <h2>{{name}}</h2>
+        <p>{{card_blurb}}</p>
+        <a href="{{slug}}/">See {{name}}<svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">{{{icons.arrow-right}}}</svg></a>
+      </article>
+{{/each}}
+    </div>
+  </main>
+{{> _footer.html}}
+</div>
+</div>
+</body>
+</html>

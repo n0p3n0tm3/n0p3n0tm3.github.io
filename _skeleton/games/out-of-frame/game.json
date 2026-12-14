@@ -1,0 +1,56 @@
+{
+  "name": "Out of Frame",
+  "page_title": "Out of Frame — a puzzle game where you only move the frame",
+  "meta_description": "Out of Frame is a puzzle game. Fluffy walks on their own. You only move the frame, and whatever is outside it stops existing.",
+  "pitch": "Fluffy walks on their own. You only move the frame, and whatever is outside it stops existing.",
+  "description": "Fluffy walks by themself through rooms made of blocks. You never steer them. You drag the frame, and anything it leaves out is simply not there. Solve each room by choosing what is there and what is not.",
+  "bullets": [
+    "90 rooms in three worlds: Foundations, Ground Floor and Staircase",
+    "Stars for solving a room in few steps",
+    "Hints for when you are stuck",
+    "Dress Fluffy in a handful of free looks",
+    "Music made entirely in code",
+    "Played with the phone held sideways",
+    "Works without an internet connection",
+    "No account and no sign-up"
+  ],
+  "bullets_in_two_columns": true,
+  "stats": [
+    {
+      "icon": "grid",
+      "big": "90 rooms",
+      "small": "to solve"
+    },
+    {
+      "icon": "layers",
+      "big": "3 worlds",
+      "small": "to walk through"
+    },
+    {
+      "icon": "offline",
+      "big": "Works offline",
+      "small": "No internet needed"
+    }
+  ],
+  "coming_line": "Coming to iOS and Android.",
+  "logo": "logo.png",
+  "logo_alt": "Out of Frame logo: Fluffy in a yellow hard hat stepping into a frame with a green flag inside",
+  "logo_alt_beside_name": "Out of Frame logo: Fluffy in a yellow hard hat stepping into a frame with a green flag inside",
+  "round_logo_corners_on_listing": true,
+  "card_blurb": "A puzzle game where Fluffy walks on their own and you only move the frame.",
+  "big_picture": {
+    "art": "art.html"
+  },
+  "policy": {
+    "date_label": "Effective date",
+    "date": "12 December 2026",
+    "back_link_at_top": true,
+    "note": [
+      "Privacy policy for the Out of Frame app. Its public address goes into App Store Connect and Google Play Console.",
+      "Keep it in step with the app. It describes a build with: no accounts, no permissions beyond vibration, a saved",
+      "game kept on the phone, optional play data sent to GameAnalytics, no ads and no purchases.",
+      "If any of that changes, update this page and the date below. Section 5 (ads and purchases) stands alone so it",
+      "can be replaced without touching the rest."
+    ]
+  }
+}

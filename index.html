@@ -5,76 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
 <title>Ghost Lab Games</title>
-<meta name="description" content="Ghost Lab Games makes small games for iPhone and Android: Twangles and Out of Frame.">
-<style>
-@font-face{font-family:"Fredoka";font-style:normal;font-weight:400 700;font-display:swap;src:url(out-of-frame/fredoka-latin-wght-normal.woff2) format("woff2")}
-:root{
-  color-scheme:light;
-  color-scheme:only light;
-  --paper:#F5F0E6;  /* the panel */
-  --bezel:#FFFDF8;  /* the white picture frame round it */
-  --ink:#2F2B27;    /* text, outlines, rules */
-  --soft:#6A6157;   /* small labels */
-  --tint:#E7DECE;   /* cards and flat fills */
-  --accent:#E0672B; /* fills only, never text */
-  --link:#B8431C;   /* link text on paper */
-  --desk:#D9D0C0;   /* the page behind the bezel */
-  --edge:rgba(47,43,39,.10);
-  --shade:rgba(47,43,39,.16);
-  --head:"Fredoka",ui-rounded,"SF Pro Rounded","Nunito","Varela Round",system-ui,-apple-system,"Segoe UI",sans-serif;
-  --body:ui-rounded,"SF Pro Rounded","Nunito","Varela Round",system-ui,-apple-system,"Segoe UI",sans-serif;
-}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
-body{margin:0;padding:16px;background:var(--desk);color:var(--ink);font:17px/1.55 var(--body)}
-img,svg{max-width:100%}
-a{color:var(--link);text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:3px;overflow-wrap:anywhere}
-a:hover{color:var(--ink)}
-a:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:6px}
-.bezel{max-width:860px;margin:0 auto;padding:10px;border-radius:20px;background:var(--bezel);border:1px solid var(--edge);box-shadow:0 10px 30px var(--shade)}
-.panel{background:var(--paper);border-radius:10px;overflow:hidden}
-.ico{width:28px;height:28px;flex:none;fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.ico *{vector-effect:non-scaling-stroke}
-.strip{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px;padding:12px 18px 14px;font-size:14px;line-height:1.45;font-weight:600}
-.strip .brand{display:flex;align-items:center;gap:8px;font-family:var(--head);font-size:15px}
-.strip .ico{width:18px;height:18px}
-.strip .side{display:flex;flex-wrap:wrap;gap:2px 18px}
-@media (min-width:700px){
-  body{padding:clamp(20px,3vw,40px)}
-  .bezel{padding:22px;border-radius:26px}
-  .strip{padding:10px 36px 12px}
-}
-.column{padding:26px 18px 22px}
-h1{margin:0;font:600 32px/1.12 var(--head)}
-.lead{margin:8px 0 0;font-size:16px;color:var(--soft)}
-.thin{height:2px;margin-top:22px;background:var(--ink);border-radius:1px}
-.games{display:grid;gap:14px;margin-top:20px}
-.game{position:relative;display:flex;flex-direction:column;align-items:flex-start;padding:20px;border:2px solid transparent;border-radius:14px;background:var(--tint)}
-.game:hover{border-color:var(--ink)}
-.game img{width:104px;height:104px;flex:none}
-.game img.square{border-radius:22%}
-h2{margin:16px 0 4px;font:600 24px/1.15 var(--head)}
-.game p{margin:0 0 16px;flex:1 0 auto}
-.game a{display:inline-flex;align-items:center;gap:8px;color:var(--ink);font:600 16px/1.3 var(--head)}
-.game a::after{content:"";position:absolute;inset:-2px;border-radius:14px}  /* the whole card is the link */
-.game a:focus-visible{outline:none}
-.game a:focus-visible::after{outline:3px solid var(--ink);outline-offset:3px}
-.game .ico{width:22px;height:22px}
-@media (min-width:600px){
-  .games{grid-template-columns:1fr 1fr}
-}
-@media (min-width:700px){
-  .column{padding:36px 36px 30px}
-  h1{font-size:38px}
-}
-</style>
+<meta name="description" content="Ghost Lab Games makes small games for iOS and Android: Twangles and Out of Frame.">
+<link rel="stylesheet" href="assets/site.css">
 </head>
-<body>
+<body class="listing">
 <div class="bezel">
 <div class="panel">
   <main class="column">
     <h1>Ghost Lab Games</h1>
-    <p class="lead">Ghost Lab Games, run by Sujith in the Netherlands</p>
     <div class="thin"></div>
     <div class="games">
       <article class="game">
@@ -92,8 +30,8 @@ h2{margin:16px 0 4px;font:600 24px/1.15 var(--head)}
     </div>
   </main>
   <footer class="strip">
-    <span class="brand"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2.5"/><rect x="7" y="9" width="10" height="6" rx="1"/></svg> Ghost Lab Games</span>
-    <span class="side"><span>Contact: <a href="mailto:ghostlabgames.support@gmail.com">ghostlabgames.support@gmail.com</a></span></span>
+    <span class="brand"><svg class="glg" viewBox="0 0 93 64" aria-hidden="true" focusable="false" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M32.54 11.35 A15 15 0 1 0 37.5 22.5 H24.3" stroke="#2F2B27" stroke-width="7"/><path d="M46.5 17 V56.5 H57.5" stroke="#E0672B" stroke-width="7"/><path d="M60.46 11.35 A15 15 0 1 1 55.5 22.5 H68.7" stroke="#2F2B27" stroke-width="7"/></svg> Ghost Lab Games</span>
+    <span class="side"><span>Ghost Lab Games, run by Sujith in the Netherlands</span><span>Contact: <a href="mailto:ghostlabgames.support@gmail.com">ghostlabgames.support@gmail.com</a></span></span>
   </footer>
 </div>
 </div>
