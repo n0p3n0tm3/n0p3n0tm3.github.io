@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>{{name}} — Privacy Policy</title>
+{{#if policy.note}}
+<!--
+{{#each policy.note}}
+  {{{this}}}
+{{/each}}
+-->
+{{/if}}
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body class="policy">
+<div class="bezel">
+<div class="panel">
+<main class="column">
+<header class="head">
+  <img src="../{{logo}}" width="{{logo_width}}" height="{{logo_height}}" alt="{{logo_alt_beside_name}}">
+  <h1><span class="n">{{name}}</span><span class="d"> — </span><span class="t">Privacy Policy</span></h1>
+</header>
+<p class="meta">{{policy.date_label}}: {{policy.date}}{{#if policy.back_link_at_top}} · <a href="../">Back to {{name}}</a>{{/if}}</p>
+
+{{{privacy_body}}}
+<p class="back"><a href="../"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">{{{icons.arrow-left}}}</svg>Back to {{name}}</a></p>
+</main>
+{{> _footer.html}}
+</div>
+</div>
+</body>
+</html>

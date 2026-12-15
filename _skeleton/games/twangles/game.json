@@ -1,0 +1,30 @@
+{
+  "name": "Twangles",
+  "page_title": "Twangles — a board game of pegs, rubber bands and triangles",
+  "meta_description": "Twangles is a quick, clever board game: stretch rubber bands across pegs, close triangles and outscore the bots.",
+  "pitch": "A quick, clever board game of pegs, rubber bands and triangles.",
+  "description": "Stretch a rubber band across four pegs. Close a small triangle and it is yours. When no moves are left, the player with the most triangles wins.",
+  "bullets": [
+    "Play against one, two or three computer opponents",
+    "Four board sizes, from a quick game to a long one",
+    "No account and no sign-up"
+  ],
+  "coming_line": "Coming to iOS and Android.",
+  "logo": "logo.png",
+  "logo_alt": "Twangles logo: a hexagon of coloured triangles",
+  "logo_alt_beside_name": "",
+  "card_blurb": "A quick, clever board game of pegs, rubber bands and triangles.",
+  "big_picture": {
+    "image": "logo.png",
+    "alt": "Twangles logo: a hexagon of coloured triangles"
+  },
+  "policy": {
+    "date_label": "Last updated",
+    "date": "14 December 2026",
+    "note": [
+      "Privacy policy for the Twangles app. Its public address goes into Google Play Console, App Store Connect",
+      "and AdMob. Keep it in step with the app: it describes the build that has Google ads only, no accounts,",
+      "no analytics of my own and no purchases. If any of that changes, update this page and the date below."
+    ]
+  }
+}

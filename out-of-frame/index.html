@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Out of Frame — a puzzle game where you only move the frame</title>
+<meta name="description" content="Out of Frame is a puzzle game. Fluffy walks on their own. You only move the frame, and whatever is outside it stops existing.">
+<link rel="stylesheet" href="../assets/site.css">
+<style>
+.scene{display:block;width:100%;max-width:478px;height:auto}
+.scene .ln{fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.scene .ft{fill:var(--tint)}
+.scene .fa{fill:var(--accent)}
+.scene .fp{fill:var(--paper)}
+.scene .gh{stroke-dasharray:5 7}  /* outside the frame: not there */
+</style>
+</head>
+<body class="home">
+<div class="bezel">
+<div class="panel">
+  <main class="split">
+    <section class="info">
+      <div class="name">
+        <img src="logo.png" width="512" height="512" alt="Out of Frame logo: Fluffy in a yellow hard hat stepping into a frame with a green flag inside">
+        <h1>Out of Frame</h1>
+      </div>
+      <div class="hero">
+        <p class="pitch">Fluffy walks on their own. You only move the frame, and whatever is outside it stops existing.</p>
+        <div class="hair"></div>
+        <ul class="stats">
+          <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg><span><b>90 rooms</b><small>to solve</small></span></li>
+          <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 3 8l9 5 9-5-9-5z"/><path d="m3 12.5 9 5 9-5"/><path d="m3 17 9 5 9-5"/></svg><span><b>3 worlds</b><small>to walk through</small></span></li>
+          <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.5 11a11 11 0 0 1 15 0"/><path d="M8 14.8a6 6 0 0 1 8 0"/><circle cx="12" cy="18.5" r="1"/><path d="M4 4l16 16"/></svg><span><b>Works offline</b><small>No internet needed</small></span></li>
+        </ul>
+      </div>
+      <p class="about">Fluffy walks by themself through rooms made of blocks. You never steer them. You drag the frame, and anything it leaves out is simply not there. Solve each room by choosing what is there and what is not.</p>
+      <ul class="features two">
+        <li>90 rooms in three worlds: Foundations, Ground Floor and Staircase</li>
+        <li>Stars for solving a room in few steps</li>
+        <li>Hints for when you are stuck</li>
+        <li>Dress Fluffy in a handful of free looks</li>
+        <li>Music made entirely in code</li>
+        <li>Played with the phone held sideways</li>
+        <li>Works without an internet connection</li>
+        <li>No account and no sign-up</li>
+      </ul>
+      <p class="caption">Coming to iOS and Android.</p>
+      <div class="gap"></div>
+      <div class="thin"></div>
+      <nav class="cards" aria-label="More">
+        <a href="privacy/"><span>Privacy policy</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 5 6v5.5c0 4.5 3 7.6 7 9.5 4-1.9 7-5 7-9.5V6l-7-3z"/><path d="m9 11.8 2.2 2.2 3.8-4"/></svg></a>
+        <a href="mailto:ghostlabgames.support@gmail.com"><span>Contact</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="m4 8 8 6 8-6"/></svg></a>
+        <a href="../"><span>All games</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 11 12 4l8 7"/><path d="M6.5 9.5V20h11V9.5"/><path d="M10 20v-5h4v5"/></svg></a>
+      </nav>
+    </section>
+    <div class="rule"></div>
+    <section class="picture">
+    <svg class="scene" viewBox="0 38 478 454" width="478" height="454" role="img" aria-label="Fluffy walks along a row of blocks towards a flag, inside the frame. Outside the frame the blocks are only dashed outlines.">
+      <defs><clipPath id="inframe"><rect x="77" y="56" width="319" height="418" rx="10"/></clipPath></defs>
+      <g><rect class="ln gh" x="8" y="310" width="150" height="150" rx="16"/><rect class="ln gh" x="164" y="310" width="150" height="150" rx="16"/><rect class="ln gh" x="320" y="310" width="150" height="150" rx="16"/><path class="ln gh" d="M22 232h69a13.8 13.8 0 0 0 -6.9 -26.4a19.5 19.5 0 0 0 -36.8 -5.8a21.8 21.8 0 0 0 -25.3 32.2z"/></g>
+      <rect class="ln fa" x="68" y="47" width="337" height="436" rx="19"/>
+      <rect class="fp" x="77" y="56" width="319" height="418" rx="10"/>
+      <g clip-path="url(#inframe)"><rect class="ln ft" x="8" y="310" width="150" height="150" rx="16"/><rect class="ln ft" x="164" y="310" width="150" height="150" rx="16"/><rect class="ln ft" x="320" y="310" width="150" height="150" rx="16"/><path class="ln fp" d="M22 232h69a13.8 13.8 0 0 0 -6.9 -26.4a19.5 19.5 0 0 0 -36.8 -5.8a21.8 21.8 0 0 0 -25.3 32.2z"/><path class="ln fp" d="M106 128h60a12 12 0 0 0 -6 -23a17 17 0 0 0 -32 -5a19 19 0 0 0 -22 28z"/><circle class="ln fa" cx="344" cy="108" r="19"/><path class="ln" d="M372.0 108.0L382.0 108.0M368.2 122.0L376.9 127.0M358.0 132.2L363.0 140.9M344.0 136.0L344.0 146.0M330.0 132.2L325.0 140.9M319.8 122.0L311.1 127.0M316.0 108.0L306.0 108.0M319.8 94.0L311.1 89.0M330.0 83.8L325.0 75.1M344.0 80.0L344.0 70.0M358.0 83.8L363.0 75.1M368.2 94.0L376.9 89.0"/><path class="ln" d="M354 310V212"/><path class="ln fa" d="M354 214l30 12-30 12z"/></g>
+      <rect class="ln" x="77" y="56" width="319" height="418" rx="10"/>
+      <image href="fluffy.png" x="196.2" y="123.7" width="92.0" height="190.2"/>
+    </svg>
+    </section>
+  </main>
+  <footer class="strip">
+    <span class="brand"><svg class="glg" viewBox="0 0 93 64" aria-hidden="true" focusable="false" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M32.54 11.35 A15 15 0 1 0 37.5 22.5 H24.3" stroke="#2F2B27" stroke-width="7"/><path d="M46.5 17 V56.5 H57.5" stroke="#E0672B" stroke-width="7"/><path d="M60.46 11.35 A15 15 0 1 1 55.5 22.5 H68.7" stroke="#2F2B27" stroke-width="7"/></svg> Ghost Lab Games</span>
+    <span class="side"><span>Ghost Lab Games, run by Sujith in the Netherlands</span><span>Contact: <a href="mailto:ghostlabgames.support@gmail.com">ghostlabgames.support@gmail.com</a></span></span>
+  </footer>
+</div>
+</div>
+</body>
+</html>

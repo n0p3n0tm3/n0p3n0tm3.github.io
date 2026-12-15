@@ -1,0 +1,11 @@
+{
+  "publisher_name": "Ghost Lab Games",
+  "publisher_line": "Ghost Lab Games, run by Sujith in the Netherlands",
+  "contact_email": "ghostlabgames.support@gmail.com",
+  "listing_title": "Ghost Lab Games",
+  "listing_description": "Ghost Lab Games makes small games for iOS and Android: Twangles and Out of Frame.",
+  "games": [
+    "twangles",
+    "out-of-frame"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "REPLACE-ME Game Name",
+  "page_title": "REPLACE-ME Game Name — a few words about the game",
+  "meta_description": "REPLACE-ME One or two sentences that search results show under the title.",
+  "pitch": "REPLACE-ME The one big sentence at the top of the game's page.",
+  "description": "REPLACE-ME A short paragraph that says how the game is played.",
+  "bullets": [
+    "REPLACE-ME first point",
+    "REPLACE-ME second point",
+    "REPLACE-ME third point"
+  ],
+  "stats": [
+    { "icon": "grid", "big": "REPLACE-ME 40 levels", "small": "to solve" },
+    { "icon": "offline", "big": "Works offline", "small": "No internet needed" }
+  ],
+  "coming_line": "Coming to iOS and Android.",
+  "logo": "logo.png",
+  "logo_alt": "REPLACE-ME Game Name logo: what the logo shows, in a few words",
+  "card_blurb": "REPLACE-ME One sentence for the game's card on the listing page.",
+  "big_picture": {
+    "image": "logo.png",
+    "alt": "REPLACE-ME Game Name logo: what the logo shows, in a few words"
+  },
+  "policy": {
+    "date_label": "Effective date",
+    "date": "REPLACE-ME 1 January 2027",
+    "back_link_at_top": true
+  }
+}
